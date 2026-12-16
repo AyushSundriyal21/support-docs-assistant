@@ -2,9 +2,9 @@
 
 A local question-answering app for support documents: upload files, ask a question, get an answer that names the file, chunk and page it came from.
 
-<!-- Screenshot: once you have taken one, replace this comment with the image, for example:
-![An answer with its source citation](docs/answer-with-citation.png) -->
-<img width="1917" height="906" alt="Screenshot 2026-12-16 223042" src="https://github.com/user-attachments/assets/af5ea694-06c7-486e-9440-e6cf67e9d11b" />
+<img width="818" height="825" alt="Solving user query using document retrieval and answering question " src="https://github.com/user-attachments/assets/6b52511f-8fa6-4d36-8fd0-e22605335bdd" />
+
+
 
 
 ## What it does
