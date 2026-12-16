@@ -111,29 +111,3 @@ Supervisors may approve exceptions in unusual cases. An exception in one case do
 
 Customers who disagree with a decision may ask for a review by a supervisor. The request should explain which decision they want reviewed and include any new relevant information. The support team will aim to provide a review response within three business days.
 
-## 11. Quick reference
-
-- **Return request:** Contact Support within 30 calendar days after delivery.
-- **Reported damage or incorrect item:** Contact Support within seven calendar days after delivery.
-- **No tracking update:** Contact Support when tracking has not changed for three business days.
-- **Package marked delivered but missing:** Check nearby delivery locations, then contact Support within seven calendar days of the delivery scan.
-- **Return inspection:** Usually completed within five business days after the return reaches the facility.
-- **Refund posting:** Sent to the original payment method after approval; the bank may take additional time to post it.
-- **Support hours:** Monday through Friday, 9:00 a.m. to 5:00 p.m. Eastern Time, excluding company holidays.
-- **Passwords and verification codes:** Never send them to Support.
-- **Policy conflict with local law:** Applicable legal requirements take precedence.
-
-## 12. Example questions for testing
-
-These questions can later be used to check whether an assistant finds the correct part of the guide:
-
-1. How long does a customer have to request a standard return?
-2. Who pays return shipping for a change-of-mind return?
-3. What should a customer do if tracking has not changed for three business days?
-4. Can a customer return an opened hygiene product?
-5. What information should a customer provide about a damaged item?
-6. How long does a refund inspection usually take?
-7. Can a support agent ask for a customer’s one-time verification code?
-8. What should happen if tracking says “delivered” but the package cannot be found?
-9. Does Northstar promise that a supervisor will approve an exception?
-10. What takes precedence if local consumer law conflicts with this guide?
