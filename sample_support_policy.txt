@@ -1,0 +1,139 @@
+# Northstar Home Goods — Customer Support Guide
+
+**Document type:** Customer support policy  
+**Version:** 1.0  
+**Effective date:** January 1, 2026  
+**Purpose:** This fictional guide is sample content for testing a document question-answering assistant. Northstar Home Goods and all policies below are invented.
+
+## 1. About Northstar
+
+Northstar Home Goods sells household products through its website. Its catalog includes cookware, lighting, storage products, small appliances, and home office accessories. Customers can place orders online and receive them by standard delivery or, where available, express delivery.
+
+This guide explains how the fictional Northstar support team handles common questions about orders, payment, delivery, returns, refunds, product issues, warranties, and account access. It is written for both customers and support staff.
+
+The guide does not replace applicable law. If a local consumer-protection requirement gives a customer a right that differs from this guide, the legal requirement takes precedence. Support staff should refer unusual cases to a supervisor instead of promising an outcome they are not authorized to provide.
+
+## 2. Support channels and hours
+
+Customers can contact Northstar Support using the help form on the website. The form asks for the customer’s name, email address, order number if available, and a short description of the issue. Customers may also use the live chat feature when it is available.
+
+The support team is open Monday through Friday, 9:00 a.m. to 5:00 p.m. Eastern Time, excluding company holidays. Live chat may close before the end of the support day when the queue is full. Messages submitted outside support hours are placed in a queue for the next business day.
+
+The usual first-response target is one business day. This is a target, not a guarantee. During major sales, severe weather, or a shipping disruption, replies may take longer. A customer who has already submitted a request should reply to the same message thread instead of opening several new requests about the same issue. Keeping the conversation together helps the team review the history.
+
+Support staff may request additional information before investigating a case. They should ask only for information relevant to the issue. Northstar Support will never ask a customer to send a full payment-card number, account password, or one-time verification code by email or chat.
+
+## 3. Orders and order changes
+
+After checkout, customers receive an order confirmation by email. The confirmation includes an order number, a list of items, the delivery address, and the amount charged. Customers should check the address and item list as soon as possible.
+
+An order may be changed or canceled while it is still being prepared. Customers should contact Support promptly and include the order number and the requested change. Northstar cannot promise that a change will be possible once packing has started or the shipment has been handed to the carrier.
+
+If an order has already shipped, the customer usually cannot change the address or remove an item through Support. The customer may be able to use the carrier’s delivery-management options, depending on the carrier and destination. If the shipment cannot be changed, the customer can contact Support after delivery to ask about the return process.
+
+Orders containing several products may arrive in separate packages. The confirmation email or shipment notification may show more than one tracking number. A missing package claim should not be opened for an item that is listed as a separate shipment and is still within its estimated delivery window.
+
+A customer who notices an unfamiliar order in their account should contact Support immediately. Support staff should verify the account using the approved process and escalate suspected unauthorized account access to the account-security team.
+
+## 4. Payment and prices
+
+The website displays product prices and any available delivery charges before the customer submits an order. The final order confirmation is the reference for the amount Northstar charged. A bank may show a temporary authorization while the order is being processed. An authorization is not always a completed charge, and its release time depends on the bank.
+
+Northstar accepts the payment methods displayed at checkout. Available methods may vary by country or region. Support staff must not promise that a payment method will become available on a particular date unless an official announcement says so.
+
+If a customer believes they were charged twice, Support should ask for the order number and the dates and amounts shown on the customer’s statement. The customer should not send a full card number. Support will compare the records and explain whether the entries are two completed charges or one completed charge plus a temporary authorization.
+
+Promotional codes must be entered before the order is submitted. A code may have an expiration date, product restrictions, or a minimum purchase amount. If a code does not work, the customer should send the code name and a screenshot of the checkout message, with personal and payment information hidden. Support cannot apply an expired promotion after the fact unless a supervisor approves an exception.
+
+## 5. Delivery and tracking
+
+When an order ships, Northstar sends a shipment notification with tracking information. Tracking updates may take up to 24 hours to appear after the carrier receives the package. The estimated delivery date is provided by the carrier and can change.
+
+If tracking has not changed for three business days, the customer may contact Support. The support agent should check the carrier status and confirm the delivery address shown on the order. If the package appears delayed, Support will explain the current status and the next expected update.
+
+A package marked “delivered” but not found should be handled carefully. The customer should check the delivery location, building mailroom, parcel locker, household members, and nearby entrances. If the package is still missing, the customer should contact Support within seven calendar days of the delivery scan. Support may ask the carrier to investigate.
+
+Northstar does not guarantee delivery to a specific room, floor, or location unless that service was explicitly included in the order. Customers should provide complete delivery instructions at checkout, but carriers may not be able to follow every request.
+
+For an incorrect address entered by the customer, Support will try to help if the order has not shipped. Once the carrier has the package, Northstar may not be able to redirect it. If the carrier returns the package to Northstar, Support will contact the customer about reshipping or refund options.
+
+## 6. Returns and refunds
+
+Customers may request a return within 30 calendar days after delivery. The item should be unused, clean, and returned with its original accessories and packaging where practical. A return request must be approved before the customer sends the item back. The support team will provide the return instructions and, when applicable, a return authorization number.
+
+Some products cannot be returned for hygiene or safety reasons once opened. These restrictions are shown on the product page or at checkout. Customized products, gift cards, and items identified as final sale are also not eligible for a standard return. These restrictions do not remove rights that customers have under applicable law.
+
+Customers are responsible for return shipping costs unless the item arrived damaged, defective, or incorrect. Northstar may provide a prepaid return label for an eligible problem with the order. Support staff should confirm the reason for the return before issuing a label.
+
+After the returned item reaches the returns facility, the team will inspect it. Inspection usually takes five business days. If approved, the refund will be sent to the original payment method. The bank or payment provider may need additional time to post the refund. Northstar cannot control that posting time.
+
+The refund amount normally covers the price paid for the returned item. Original delivery charges are not refunded for a change-of-mind return. If Northstar sent the wrong item or the product arrived damaged, Support should review whether the original delivery charge is eligible for refund.
+
+Customers should keep the carrier receipt and tracking number until the return is complete. If tracking shows that a return was delivered but the customer has not received a refund after ten business days, they can contact Support with the return authorization number and tracking details.
+
+## 7. Damaged, defective, or incorrect items
+
+A customer who receives a damaged, defective, or incorrect product should contact Support within seven calendar days after delivery. The customer should provide the order number, a description of the problem, and clear photographs when practical. Photographs should show the item and the damage without including unrelated personal information.
+
+Support will review the details and may offer a replacement, repair, return, or refund depending on the product and circumstances. The customer should not discard a damaged item until Support explains whether it needs to be returned or inspected. For safety reasons, the customer should stop using a product that appears to have an electrical or structural defect.
+
+If a replacement is approved, Northstar will send it after confirming availability. If the item is out of stock, Support will discuss the available options. A replacement shipment may have a different delivery estimate from the original order.
+
+For an incorrect item, Support should compare the item received with the order confirmation. If Northstar shipped the wrong product, the support team will explain how to return it and arrange the appropriate resolution. Customers should not be charged return shipping for an item Northstar sent by mistake.
+
+## 8. Warranty and product assistance
+
+Some products include a limited manufacturer warranty. The warranty period and coverage are listed on the product page or in the materials included with the product. Warranty coverage may exclude damage caused by misuse, unauthorized repair, normal wear, or an accident.
+
+Customers seeking warranty help should provide the order number, product name, and a description of the issue. Support may ask for the serial number or photographs if these are needed to identify the product or assess the problem. The customer should not attempt a repair that could create a safety risk.
+
+A warranty does not automatically cover every issue reported during the warranty period. The manufacturer or Northstar may need to inspect the product before deciding whether a repair or replacement is covered. Support staff should describe the review process without guaranteeing a result before the review is complete.
+
+For basic product questions, customers should first consult the product manual and safety instructions. Support can help locate those materials or explain documented setup steps. If instructions appear inconsistent or a product may be unsafe, the case should be escalated to the product team.
+
+## 9. Account access and privacy
+
+Customers can reset a forgotten password using the “Forgot password” link on the sign-in page. The reset link is sent to the email address registered to the account. If the message does not arrive, the customer should check the spam folder and confirm that they entered the correct email address.
+
+If a customer can no longer access the registered email address, Support will follow the account-recovery verification process. Support agents must not change the account email based only on a request received from an unverified address.
+
+Customers should not share passwords or one-time codes with anyone claiming to be a support agent. Northstar staff will not ask for those details. If a customer believes their account was accessed without permission, they should reset the password if possible and contact Support.
+
+Northstar uses customer information to handle orders and support requests. Support staff should access customer records only when needed for their work. Customers can ask Support how to submit a privacy request, such as a request to correct account details or learn what information is held about them. Requests may require identity verification.
+
+## 10. Escalations and exceptions
+
+A support case should be escalated when it involves a safety concern, suspected fraud, unauthorized account access, a legal notice, a privacy request, a repeated delivery failure, or a policy exception that the agent cannot approve.
+
+Before escalating, the agent should record the order number, the customer’s stated problem, relevant dates, steps already taken, and the outcome the customer is requesting. The notes should be factual and concise. Sensitive payment information and passwords must never be included.
+
+Supervisors may approve exceptions in unusual cases. An exception in one case does not automatically change the policy for future cases. Support staff should not promise an exception until the supervisor has approved it.
+
+Customers who disagree with a decision may ask for a review by a supervisor. The request should explain which decision they want reviewed and include any new relevant information. The support team will aim to provide a review response within three business days.
+
+## 11. Quick reference
+
+- **Return request:** Contact Support within 30 calendar days after delivery.
+- **Reported damage or incorrect item:** Contact Support within seven calendar days after delivery.
+- **No tracking update:** Contact Support when tracking has not changed for three business days.
+- **Package marked delivered but missing:** Check nearby delivery locations, then contact Support within seven calendar days of the delivery scan.
+- **Return inspection:** Usually completed within five business days after the return reaches the facility.
+- **Refund posting:** Sent to the original payment method after approval; the bank may take additional time to post it.
+- **Support hours:** Monday through Friday, 9:00 a.m. to 5:00 p.m. Eastern Time, excluding company holidays.
+- **Passwords and verification codes:** Never send them to Support.
+- **Policy conflict with local law:** Applicable legal requirements take precedence.
+
+## 12. Example questions for testing
+
+These questions can later be used to check whether an assistant finds the correct part of the guide:
+
+1. How long does a customer have to request a standard return?
+2. Who pays return shipping for a change-of-mind return?
+3. What should a customer do if tracking has not changed for three business days?
+4. Can a customer return an opened hygiene product?
+5. What information should a customer provide about a damaged item?
+6. How long does a refund inspection usually take?
+7. Can a support agent ask for a customer’s one-time verification code?
+8. What should happen if tracking says “delivered” but the package cannot be found?
+9. Does Northstar promise that a supervisor will approve an exception?
+10. What takes precedence if local consumer law conflicts with this guide?
