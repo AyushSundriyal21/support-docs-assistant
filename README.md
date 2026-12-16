@@ -4,6 +4,8 @@ A local question-answering app for support documents: upload files, ask a questi
 
 <!-- Screenshot: once you have taken one, replace this comment with the image, for example:
 ![An answer with its source citation](docs/answer-with-citation.png) -->
+<img width="1917" height="906" alt="Screenshot 2026-12-16 223042" src="https://github.com/user-attachments/assets/af5ea694-06c7-486e-9440-e6cf67e9d11b" />
+
 
 ## What it does
 
